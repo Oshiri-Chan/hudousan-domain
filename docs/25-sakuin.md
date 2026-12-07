@@ -58,7 +58,10 @@
 | 送金の4類型 | [4](04-shunyu-kannri.md)、[12](12-owner-soukin.md) |
 | 積立金 | [4](04-shunyu-kannri.md) |
 | 入金消込と過不足金 | [11](11-yachin-kannri.md) |
-| 督促と保証会社 | [11](11-yachin-kannri.md) |
+| 督促と保証会社 | [11](11-yachin-kannri.md)、[27](27-okane-hosho.md) |
+| 保証会社・連帯保証人・求償 | [27](27-okane-hosho.md) |
+| 火災保険と家財保険 | [27](27-okane-hosho.md) |
+| 敷金の流れ（預かる・分別・精算・返還） | [17](17-minpou-chintaishaku.md)、[27](27-okane-hosho.md) |
 | オーナーチェンジの期間管理 | [12](12-owner-soukin.md) |
 | 会計連動（仕訳） | [12](12-owner-soukin.md) |
 
@@ -116,10 +119,13 @@
 | 分別管理 | [16](16-chintai-kannri-gyouhou.md) |
 | 帳簿・標識・定期報告 | [16](16-chintai-kannri-gyouhou.md) |
 | サブリースの規制 | [16](16-chintai-kannri-gyouhou.md) |
-| 民法の賃貸借の構造 | [17](17-minpou-chintaishaku.md) |
+| 民法の賃貸借（修繕・原状回復・敷金・転貸） | [17](17-minpou-chintaishaku.md) |
 | 借地借家法の更新・対抗力 | [18](18-shakuchi-shakka.md) |
-| 宅建業法の免許・広告・取引態様 | [19](19-takken-gyouhou.md) |
+| 宅建業法の免許・広告・重説・37条・報酬 | [19](19-takken-gyouhou.md) |
 | 電子契約と電磁的方法 | [20](20-zeimu-jouhou.md) |
+| 5法令の全体地図と場面別逆引き | [26](26-hourei-map.md) |
+| 現場の10場面での確認順序 | [28](28-genba-shudan.md) |
+| 混同しやすい用語のたとえ話 | [29](29-yougo-yasashii.md) |
 
 ### 経営
 
@@ -160,10 +166,15 @@
 | 図18-2 | 転借人の保護 | [18](18-shakuchi-shakka.md) |
 | 図21-1 | 指標の木 | [21](21-kpi.md) |
 | 図22-1 | リスクの優先度 | [22](22-toshi-risk.md) |
+| 図26-1 | 5つの法令と業務の4側面 | [26](26-hourei-map.md) |
+| 図26-2 | サブリースに関わる4法令 | [26](26-hourei-map.md) |
+| 図27-1 | 入居者が払うお金の全体像 | [27](27-okane-hosho.md) |
+| 図27-2 | 保証会社の立て替えと求償 | [27](27-okane-hosho.md) |
+| 図28-1 | 滞納対応の判断フロー | [28](28-genba-shudan.md) |
+| 表2-1 | 契約の4類型 | [2](02-keiyaku-kiso.md) |
 | 表3-1 | 主な費用項目 | [3](03-chinryo-hiyou.md) |
 | 表12-1 | 控除の種類 | [12](12-owner-soukin.md) |
 | 表16-1 | 賃貸住宅管理業法の義務一覧 | [16](16-chintai-kannri-gyouhou.md) |
-| 表18-1 | 契約の4類型 | [2](02-keiyaku-kiso.md) |
 | 表22-1 | 法令違反の帰結 | [22](22-toshi-risk.md) |
 
 ## 25.4 章末問題索引
@@ -185,30 +196,33 @@
 | [13](13-shuzen-kunki.md) | 関連付けの効果 | 負担額の計算 | 1社見積のリスク |
 | [14](14-koushin-kaiyaku.md) | 更新の準備時期 | 更新料と逸失（計算） | 退去日確定の問題点 |
 | [15](15-owner-kankei.md) | 定期報告の条文 | 報告自動化の効果（計算） | 値下げの判断 |
-| [16](16-chintai-kannri-gyouhou.md) | 管理業務の範囲 | 業務管理者の不足（計算） | 分別管理の問題 |
-| [17](17-minpou-chintaishaku.md) | 民法604条の不適用 | 原状回復の計算 | 全額負担の説明 |
+| [16](16-chintai-kannri-gyouhou.md) | 登録規模（200戸） | 更新手数料・期間・業務管理者（計算） | 月次報告と施行規則40条 |
+| [17](17-minpou-chintaishaku.md) | 民法621条の除外2点 | 原状回復と敷金精算（計算） | 敷金の最終月家賃充当請求 |
 | [18](18-shakuchi-shakka.md) | 通知期間 | 更新料の計算 | 退去の説明 |
-| [19](19-takken-gyouhou.md) | 免許が必要な行為 | 専任宅建士の確認 | 誇大広告 |
+| [19](19-takken-gyouhou.md) | 免許が必要な行為 | 専任宅建士の必要人数（計算） | 誇大広告と罰則 |
 | [20](20-zeimu-jouhou.md) | 電磁的記録の根拠 | 承諾率の計算 | 電子契約の評価 |
 | [21](21-kpi.md) | 先行と遅行 | 反響増の効果（計算） | 目標設定の問題 |
 | [22](22-toshi-risk.md) | 投資回収期間 | 値下げの損益分岐（計算） | 業務管理者1人のリスク |
+| [26](26-hourei-map.md) | 場面別の参照法令 | 誰を守る法律か | サブリースに関わる複数法令 |
+| [27](27-okane-hosho.md) | 保証会社と連帯保証人 | 敷金返還額（計算） | 保証会社を外す要望への対応 |
+| [28](28-genba-shudan.md) | 場面対応の基本手順 | 退去要求への確認と回答 | 原状回復の争いへの対応 |
+| [29](29-yougo-yasashii.md) | 敷金と礼金の違い | 専門用語の日常語言い換え | 共益費と管理費の質問対応 |
 
 ## 25.5 未取得の情報索引
 
 | 未取得の情報 | 関連章 | 確認先 |
 | --- | --- | --- |
-| 民法第601条〜第622条の2の本文 | [17](17-minpou-chintaishaku.md) | e-Gov 法令検索（`129AC0000000089`） |
-| 宅建業法第35条・第37条・第46条 | [19](19-takken-gyouhou.md)、[10](10-moushikomi-keiyaku.md) | e-Gov（`327AC1000000176`） |
-| 賃貸住宅管理業法 第22条〜第27条（監督）、第14条第1項第5号、各種別記様式 | [16](16-chintai-kannri-gyouhou.md) | e-Gov（`502AC0000000060`） |
-| 原状回復ガイドライン | [6](06-genjou-kaifuku.md)、[17](17-minpou-chintaishaku.md) | 国土交通省 |
+| 宅建業法第46条に基づく国土交通省告示（報酬上限の具体的算定式） | [19](19-takken-gyouhou.md)、[1](01-gyoumu-kouzou.md)、[3](03-chinryo-hiyou.md) | 国土交通省告示 |
+| 賃貸住宅管理業法 各種別記様式の書式内容 | [16](16-chintai-kannri-gyouhou.md) | e-Gov（`502M60000800083`） |
+| 原状回復をめぐるトラブルとガイドライン（項目別の具体的目安） | [6](06-genjou-kaifuku.md)、[17](17-minpou-chintaishaku.md) | 国土交通省 |
 | 賃貸住宅標準契約書 | [17](17-minpou-chintaishaku.md) | 国土交通省 |
 | インボイス制度 | [20](20-zeimu-jouhou.md) | 国税庁 |
 | 電子帳簿保存法 | [20](20-zeimu-jouhou.md) | 国税庁 |
-| IT重説の要件 | [20](20-zeimu-jouhou.md) | 国土交通省 |
+| IT重説の実施要領・運用要件 | [20](20-zeimu-jouhou.md) | 国土交通省 |
 | 個人情報の第三者提供 | [20](20-zeimu-jouhou.md) | 個人情報保護委員会 |
 | CRIX の具体数値 | [5](05-kushitsu-chinryo.md) | 無料公開資料（vol.32 等） |
 | 業界平均の手数料率・空室率 | [4](04-shunyu-kannri.md)、[5](05-kushitsu-chinryo.md) | 公的統計・団体資料 |
 
 ---
 
-前後の章: [第24章: 総合ケース](24-case.md) ／ [目次](../README.md)
+前後の章: [第24章: 総合ケース](24-case.md) ／ [第26章: 法令の全体地図](26-hourei-map.md)
